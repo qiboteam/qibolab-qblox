@@ -3698,14 +3698,14 @@ test = ["PyVisa-sim (>=0.6.0)", "coverage[toml] (>=6.2)", "mypy (>=0.940)", "pan
 
 [[package]]
 name = "qibolab"
-version = "0.2.18"
+version = "0.2.19"
 description = "Quantum hardware module and drivers for Qibo"
 optional = false
 python-versions = "<3.15,>=3.12"
 groups = ["main"]
 files = [
-    {file = "qibolab-0.2.18-py3-none-any.whl", hash = "sha256:15d4531bee2bb4f44f29e46f5c613cdab4f00246efdc4fee4c1e5f8112c2acd4"},
-    {file = "qibolab-0.2.18.tar.gz", hash = "sha256:c22d5357c22be3dc50bd685679d2d8cb63cb608f075e315015220eb19596f2a9"},
+    {file = "qibolab-0.2.19-py3-none-any.whl", hash = "sha256:c5d03e2dfa80e8b3bcdb80816199be9e25e23b184d2baec7c3dc0446bc582ea4"},
+    {file = "qibolab-0.2.19.tar.gz", hash = "sha256:eb0f9a321921faf785fedaaa87b034cc4333398c990a7697327b4f73c394a9bf"},
 ]
 
 [package.dependencies]
@@ -5030,4 +5030,4 @@ viz = ["cartopy (>=0.25)", "matplotlib (>=3.10)", "nc-time-axis", "seaborn"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<3.15"
-content-hash = "f566beabdad8b9c3335315fd1b136e2c0ef5ffbe08a41c9328cc3c0524828821"
+content-hash = "9019d6ab9912c3954bd6037d42832d03b5d2edf8c6538940e64b42a1895ba8e4"
